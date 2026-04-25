@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Portfolio FSL</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/icon.png" type="image/png">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#home" class="logo">Portfolio FSL</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Chi Sono</a></li>
+                    <li><a href="#portfolio">Progetti Scolastici</a></li>
+                    <li><a href="#github">Altri Progetti</a></li>
+                    <li><a href="#contact">Contatti</a></li>
+                </ul>
+                <button class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <div class="overlay"></div>
+
+    <section id="home">
+        <div class="stars"></div>
+        <div class="container">
+            <div class="home-content">
+                <h1>Ciao, sono <span class="highlight">Alessandro</span></h1>
+                <p class="intro-text">Benvenuto nel mio portfolio. Qui puoi esplorare il mio percorso scolastico e i miei progetti personali.</p>
+                <div class="home-links">
+                    <a href="#about">Chi Sono</a>
+                    <a href="#portfolio">Progetti Scolastici</a>
+                    <a href="#github">Altri Progetti</a>
+                    <a href="#contact">Contattami</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>Chi Sono</h2>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="./img/profile.png" alt="Foto Profilo">
+                </div>
+                <div class="about-text">
+                    <h3>
+                        <span class="tooltip" data-tooltip="allekks_b">Alessandro Buscema</span>
+                    </h3>
+                    <p>Sono uno studente della classe 4^M all'<a class="linkDescrizione" href="https://www.pascal.edu.it/" target="_blank">istituto tecnico Blaise Pascal di Reggio Emilia</a>.</p>
+                    <p>Sono appassionato di informatica, in particolare di programmazione a basso livello. <br> Mi piace lavorare su programmi ottimizzati e affrontare contesti con risorse limitate, come poca memoria o potenza di calcolo.</p>
+                    <p>Nel tempo libero sviluppo progetti personali per migliorare le mie competenze. <br> Il mio obiettivo è proseguire gli studi per crescere nel campo dell’informatica.</p>
+                    <div class="btn-group spaced-buttons">
+                        <a href="about.html" class="btn">Di più su di me</a>
+                        <a href="#portfolio" class="btn">Esplora i miei progetti</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="container">
+            <h2>Progetti Scolastici</h2>
+            <div class="portfolio-tabs">
+                <button class="tab-btn" data-tab="year2024">Anno 2024/2025</button>
+                <button class="tab-btn active" data-tab="year2025">Anno 2025/2026</button>
+                <button class="tab-btn" data-tab="year2026">Anno 2026/2027</button>
+            </div>
+
+            <div id="year2024" class="tab-content">
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <a href="school_projects/project0.html">
+                            <img src="img/progetto0-24x25.png" alt="Progetto UST-PTCO" class="project-img">
+                            <div class="project-info">
+                                <h3 class="project-title">Progetto UST</h3>
+                                <p class="project-desc">Incontro online con il prof. Vairo sul significato del PCTO (FSL), visto non solo come obbligo scolastico, ma come opportunità per orientarsi nel mondo del lavoro e scoprire le proprie potenzialità.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="project-card">
+                        <a href="school_projects/project1.html">
+                            <img src="img/progetto1-24x25.png" alt="Progetto 1" class="project-img">
+                            <div class="project-info">
+                                <h3 class="project-title">Monta & Smonta</h3>
+                                <p class="project-desc">Abbiamo smontato e rimontato vecchi computer per studiarne i componenti interni, approfondendo il funzionamento di elementi chiave come scheda madre, processore, RAM e alimentatore, e sviluppando competenze utili per la manutenzione e la riparazione.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="project-card">
+                        <a href="school_projects/project2.html">
+                            <img src="img/progetto2-24x25.png" alt="Progetto 2" class="project-img">
+                            <div class="project-info">
+                                <h3 class="project-title">Progetto medie</h3>
+                                <p class="project-desc">Ho partecipato a un progetto PCTO (FSL) presso le scuole medie "Leonardo da Vinci" di Reggio Emilia. Insieme ad altri studenti, abbiamo introdotto i ragazzi di seconda media alle basi del linguaggio C++.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="year2025" class="tab-content active">
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <a href="school_projects/project3.html">
+                            <img src="img/progetto3-25x26.png" alt="Giovani e Imprese CNA" class="project-img">
+                            <div class="project-info">
+                                <h3 class="project-title">Giovani e Imprese CNA</h3>
+                                <p class="project-desc">Un incontro con la CNA che ha affrontato le dinamiche del mercato del lavoro, il ruolo dell'automazione e l'importanza di equilibrare competenze tecniche e trasversali nel percorso di orientamento professionale.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="project-card">
+                        <a href="school_projects/project4.html">
+                            <img src="img/progetto4-25x26.png" alt="Mi Presento: CV e Colloquio" class="project-img">
+                            <div class="project-info">
+                                <h3 class="project-title">Mi Presento: CV e Colloquio</h3>
+                                <p class="project-desc">Uno spazio dedicato all'arte di presentarsi nel mondo del lavoro, dalla costruzione di un curriculum vitae efficace alla gestione consapevole del colloquio con un potenziale datore di lavoro.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="project-card">
+                        <a href="school_projects/project5.html">
+                            <img src="img/progetto5-25x26.png" alt="Polarity: Sviluppo Web Moderno" class="project-img">
+                            <div class="project-info">
+                                <h3 class="project-title">Polarity: Sviluppo Web</h3>
+                                <p class="project-desc">Un'immersione nel mondo dello sviluppo web moderno, dall'architettura di applicazioni scalabili a JavaScript e TypeScript, fino alla responsabilità professionale dello sviluppatore e l'importanza di un portfolio solido.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="year2026" class="tab-content">
+                <div class="empty-projects">
+                    <div class="empty-icon">✨</div>
+                    <h3>Futuri progetti</h3>
+                    <p>I progetti dell'anno scolastico 2026/2027 appariranno qui quando disponibili.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="github">
+        <div class="container">
+            <h2>GitHub</h2>
+            <div class="github-wrapper">
+                <div class="github-card">
+                    <div class="github-avatar">
+                        <img src="https://github.com/Skell4.png" alt="Skell4 avatar">
+                    </div>
+                    <div class="github-info">
+                        <h3>allekks_b</h3>
+                        <p>Qui trovi tutti i miei progetti personali e altri progetti scolastici.</p>
+                        <a href="https://github.com/Skell4" target="_blank" class="btn github-btn">
+                            <svg class="github-icon" viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                            </svg>
+                            Visita il profilo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contatti</h2>
+            <div class="contact-info">
+                <h3>Rimaniamo in contatto</h3>
+                <p>Per collaborazioni, opportunità o semplicemente per una chiacchierata, non esitare a contattarmi.</p>
+                <div class="contact-card">
+                    <img src="img/email.png" alt="Email Icon" class="contact-icon">
+                    <span>allekks.b.scuola@gmail.com</span>
+                </div>
+                <div class="contact-card">
+                    <img src="img/discord.png" alt="Discord Icon" class="contact-icon">
+                    <span>allekks_b</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="footer-text">© Portfolio FSL 2025~2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
